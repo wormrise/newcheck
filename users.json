@@ -1,0 +1,35 @@
+{
+  "gg_106263452150533879793": {
+    "streamer": "WFT",
+    "extension": "teamwft",
+    "game": "wormate.io",
+    "note": "Please don't copy my code",
+    "programmer": "TeaWFT",
+    "e": "not_empty",
+    "z": "c",
+    "s11": "0.0.0.0.0.0.0.0.0.0.0",
+    "sw": 1,
+    "tt": 0,
+    "vs": 42,
+    "dsg": [],
+    "propertyList": [
+      {
+        "id": 1106,
+        "type": "SKIN"
+      }
+    ],
+    "cc": "<style></style><div id=\"div_map\"></div><p id=\"exp_time\" class=\"expiry-date\">Activation: 31/12/2026</p>",
+    "cm": "",
+    "cr": "",
+    "ccc": "iq",
+    "ccg": [
+      "Will Kill and Headshot statistics be removed?",
+      "There was a connection problem!"
+    ],
+    "is_subscriber": true,
+    "show_discord": false,
+    "player_name": "Platen",
+    "server_time": "2028-06-23 23:33:23",
+    "country": "tr"
+  }
+}
